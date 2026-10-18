@@ -50,4 +50,13 @@ def int_product():
 
 
 def calc_avarage():
-    
+    item1 = int(input("How heavy is this item? "))
+    number_of_item_1 = int(input("How much of this item do you have? "))
+    item2 = int(input("How heavy is this other item? "))
+    number_of_item_2 = int(input("How much of this item do you have? "))
+    step1 = item1 * number_of_item_1
+    step2 = item2 * number_of_item_2
+    step3 = step1 + step2
+    step4 = step3/(number_of_item_1 + number_of_item_2)
+    print(step4)
+calc_avarage()
