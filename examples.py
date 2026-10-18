@@ -28,8 +28,26 @@ def day_count():
     remain_day = user_input % year
     num_of_week =  int(remain_day/week)    
     remain_day2 = remain_day % week
-    print(num_of_year)
-    print(num_of_week)
-    print(remain_day2)
-day_count()
+    #print(num_of_year)
+    #print(num_of_week)
+    #print(remain_day2)
+#day_count()
 
+
+def int_sum():
+    number1 = int(input("Choose a number "))
+    number2 = int(input("Choose a second number "))
+    sum = number1 + number2
+    #print(sum)
+#int_sum() 
+
+def int_product():
+    num1 = int(input("Choose a number "))
+    num2 = int(input("Choose a second number "))
+    product = num1 * num2
+    #print(product)
+#int_product()
+
+
+def calc_avarage():
+    
