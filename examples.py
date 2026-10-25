@@ -59,4 +59,20 @@ def calc_avarage():
     step3 = step1 + step2
     step4 = step3/(number_of_item_1 + number_of_item_2)
     print(step4)
-calc_avarage()
+#calc_avarage()
+
+
+
+def print_salery():
+    employee_ID = input("what would you want your ID to be? (10 characters or less, and greater than 3 characters) ")
+    character_count = len(employee_ID)
+    if  3 > character_count > 10:
+        print("your ID is above 10 characters, or less that 3 characters")
+        return                          
+    employee_work_time = int(input("how much hours do you want to work? "))
+    employee_salery = int(input("what is your salery/hr? "))
+    salery = employee_work_time * employee_salery
+    yearly_monthly = input("would you like your salery monthly or yearly? ")
+    total = print(F"your {yearly_monthly} salery is U$ {salery}!, and your ID is {employee_ID}! ")
+    print(total)
+print_salery()
