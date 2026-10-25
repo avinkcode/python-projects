@@ -73,6 +73,5 @@ def print_salery():
     employee_salery = int(input("what is your salery/hr? "))
     salery = employee_work_time * employee_salery
     yearly_monthly = input("would you like your salery monthly or yearly? ")
-    total = print(F"your {yearly_monthly} salery is U$ {salery}!, and your ID is {employee_ID}! ")
-    print(total)
+    print(F"your {yearly_monthly} salery is U$ {salery}!, and your ID is {employee_ID}! ")
 print_salery()
