@@ -74,4 +74,30 @@ def print_salery():
     salery = employee_work_time * employee_salery
     yearly_monthly = input("would you like your salery monthly or yearly? ")
     print(F"your {yearly_monthly} salery is U$ {salery}!, and your ID is {employee_ID}! ")
-print_salery()
+#print_salery()
+
+
+def find_max():
+    num1 = int(input("enter a number "))
+    num2 = int(input("enter another number "))
+    num3 = int(input("enter the last number "))
+    maximum = max(num1,num2,num3)
+    print(f"the maximum of the 3 numbers you picked is {maximum}!")
+#find_max()
+
+def find_max2():
+    num1 = int(input("enter a number "))
+    num2 = int(input("enter another number "))
+    num3 = int(input("enter the last number "))
+    maximum = 0
+    if num1 > num2:
+        maximum = num1
+        if maximum < num3:
+            maximum = num3
+    else:
+        maximum = num2
+        if maximum < num3:
+            maximum = num3
+    print(f"the maximum of the 3 numbers you picked is {maximum}!")      
+find_max2()
+
