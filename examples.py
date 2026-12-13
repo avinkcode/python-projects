@@ -99,5 +99,27 @@ def find_max2():
         if maximum < num3:
             maximum = num3
     print(f"the maximum of the 3 numbers you picked is {maximum}!")      
-find_max2()
+#find_max2()
 
+def avarage_consumpion():
+    distance = int(input("how much distance in miles are you going? "))
+    fuel = int(input("how much gallons are you using? "))
+    avrage_consumption = distance / fuel
+    print(f" your avarage consumpsion is {avrage_consumption} miles!")
+#avarage_consumpion()
+
+def convert_seconds ():
+    seconds = int(input("How much seconds do you want to convert? "))
+    minutes = seconds / 60
+    hours = minutes / 60
+    print(f"you chose {seconds} seconds, and {minutes} minutes. and finally {hours} hours.")
+#convert_seconds()
+def Bhāskaras_Formula():
+    varible_a = int(input("input a number for the A varible " ))
+    varible_b = int(int(input("input a number for the B varible " )))
+    varible_c = int(input("input a number for the C varible " ))    
+    square_root_formula = math.sqrt(abs(varible_b*varible_b - 4*varible_a*varible_c))  
+    positive_full_formula = (-varible_b + square_root_formula)/(2*varible_a)
+    negative_full_formula = (-varible_b - square_root_formula)/(2*varible_a)
+    print(f"the positive answer of the number you chose is {positive_full_formula}, and the negative answer is {negative_full_formula}")
+#Bhāskaras_Formula()
