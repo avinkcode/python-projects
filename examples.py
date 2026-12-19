@@ -137,6 +137,40 @@ def range():
         print(f"{integer} is in the third range(41-60)")
     elif integer >= 61 and integer <= 80:
         print(f"{integer}  is in the fourth range(61-80)")
-range()
+#range()
+
+def sum_odd():
+    sum  = 0
+    num1 = int(input("enter a number "))
+    num2 = int(input("enter another number "))
+    num3 = int(input("enter a third number "))
+    num4 = int(input("enter the fourth number "))
+    num5 = int(input("enter the final number "))
+    if num1 % 2 != 0:
+        sum = sum + num1
+    if num2 % 2 != 0:
+        sum = sum + num2
+    if num3 % 2 != 0:
+        sum = sum + num3
+    if num4 % 2 != 0:
+        sum = sum + num4
+    if num5 % 2 != 0:
+        sum = sum + num5
+    print(f"the sum of all the odd numbers you chose is {sum}")
+#sum_odd()
+
+def sum_even():
+    sum = 0
+    comma_seperated_input = input("enter numbers seperated with commas ")
+    list_of_numbers = comma_seperated_input.split(",")
+    for number in list_of_numbers:
+        int_number = int(number)
+        if int_number % 2 == 0:
+            sum = int_number + sum
+    print(f"the sum of all the even numbers you picked is {sum}")
+sum_even()
+
+
+    
 
     
