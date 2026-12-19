@@ -123,3 +123,20 @@ def Bhāskaras_Formula():
     negative_full_formula = (-varible_b - square_root_formula)/(2*varible_a)
     print(f"the positive answer of the number you chose is {positive_full_formula}, and the negative answer is {negative_full_formula}")
 #Bhāskaras_Formula()
+
+def range():
+    integer = int(input("please enter a number that is 0-80: "))
+    if integer <= 0 or integer > 80:
+        print("your number should be between 0-80, please re-enter")
+        return
+    if integer >= 0 and integer <= 20:
+        print(f"{integer} is in the first range(0-20)")
+    elif integer >= 21 and integer <= 40:
+        print(f"{integer} is in the second range(21-40)")
+    elif integer >= 41 and integer <= 61:
+        print(f"{integer} is in the third range(41-60)")
+    elif integer >= 61 and integer <= 80:
+        print(f"{integer}  is in the fourth range(61-80)")
+range()
+
+    
