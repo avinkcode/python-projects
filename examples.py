@@ -171,12 +171,16 @@ def sum_even():
 #sum_even()
 
 def triangle_perimeter(): 
-    first_num = int(input("please enter a first number that can be a whole number or a decimal for your triangles perimeter "))
-    second_num = int(input("please enter a second number that can be a whole number or a decimal for your triangles perimeter "))
-    third_num = int(input("please enter a third number that can be a whole number or decimal for your triangles perimeter "))
+    first_num = float(input("please enter a first number that can be a whole number or a decimal for your triangles perimeter "))
+    second_num = float(input("please enter a second number that can be a whole number or a decimal for your triangles perimeter "))
+    third_num = float(input("please enter a third number that can be a whole number or decimal for your triangles perimeter "))
     sum = first_num + second_num + third_num
     total = print(f"the perimeter of your triangle is {sum}!")
-triangle_perimeter()
+#triangle_perimeter()
     
-
-    
+def triangle_area():
+    first_num = float(input("please enter a base for your triangle that can be a whole number or a decimal "))
+    second_num = float(input("please enter a hight number for your triangle that can be a whole number or a decimal "))    
+    area = (first_num*second_num)/2
+    total = print(f"the area of your triangle is {area}!")
+triangle_area()
