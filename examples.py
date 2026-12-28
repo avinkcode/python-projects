@@ -168,9 +168,15 @@ def sum_even():
         if int_number % 2 == 0:
             sum = int_number + sum
     print(f"the sum of all the even numbers you picked is {sum}")
-sum_even()
+#sum_even()
 
-
+def triangle_perimeter(): 
+    first_num = int(input("please enter a first number that can be a whole number or a decimal for your triangles perimeter "))
+    second_num = int(input("please enter a second number that can be a whole number or a decimal for your triangles perimeter "))
+    third_num = int(input("please enter a third number that can be a whole number or decimal for your triangles perimeter "))
+    sum = first_num + second_num + third_num
+    total = print(f"the perimeter of your triangle is {sum}!")
+triangle_perimeter()
     
 
     
